@@ -1,0 +1,15 @@
+1.  Wyświetl wszystkie informacje o wszystkich uczniach, pomijając id.
+2.  Wyświetl wszystkie informacje o uczniu z id=6.
+3.  Wyświetl wszystkie informacje o uczniach z id od 7 do 11.
+4.  Wyświetl wszystkie informacje o uczniach z id 12, 14 i 17.
+5.  Wyświetl wszystkie informacje o wszystkich uczniach, pomijając uczniów z id 2 i 20.
+6.  Wyświetl wszystkie informacje o uczniach z klasy 2b.
+7.  Wyświetl imię, nazwisko, klasę oraz miasto zamieszkania uczniów z Gliwic.
+8.  Wyświetl imię, nazwisko, klasę oraz miasto zamieszkania uczniów z Gliwic, którzy nie są uczniami klasy 2b.
+9.  Wyświetl imię, nazwisko, klasę oraz miasto zamieszkania uczniów z Gliwic i klasy 2b.
+10. Wyświetl imię, nazwisko, klasę oraz miasto zamieszkania uczniów z Gliwic i klasy 2b oraz uczniów z Warszawy i klasy 3i.
+11. Wyświetl imię, nazwisko, klasę i adres e-mail uczniów z Zabrza, mających adres e-mail w domenie wp.pl.
+12. Wyświetl imię i nazwisko uczniów, których nazwiska zawierają literę N.
+13. Wyświetl imię i nazwisko uczniów, których nazwiska zawierają literę W i, którzy nie mieszkają w Warszawie.
+14. Wyświetl imię, nazwisko i numer telefonu uczniów, których numery zaczynają i kończą się cyfrą 4.
+
